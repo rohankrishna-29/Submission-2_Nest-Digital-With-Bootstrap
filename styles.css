@@ -1,0 +1,86 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f7fa;
+  color: #212529;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.page-content {
+  flex: 1;
+}
+
+.navbar {
+  padding: 0.8rem 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  margin-right: 12px;
+}
+
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+}
+
+.page-title {
+  font-weight: 700;
+}
+
+.page-subtitle {
+  color: #6c757d;
+  max-width: 700px;
+  margin: auto;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  height: 100%;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.carousel img {
+  height: 500px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #212529;
+  color: #adb5bd;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+.contact-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
